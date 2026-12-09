@@ -43,7 +43,7 @@ jobs:
             exit 1
           fi
       # Instala o Node 24, sem cache (cache de dependências em job de publicação é um risco desnecessário).
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       # Instala as dependências de teste exatamente como no package-lock.json, sem rodar scripts de instalação.
@@ -80,7 +80,7 @@ jobs:
             exit 1
           fi
       # Instala o Node 24, sem cache. Sem npm ci: o empacotador usa só módulos do próprio Node, então não existe node_modules aqui.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
       # Gera dist/extensao-fipe-chrome-<versão>.zip e dist/extensao-fipe-firefox-<versão>.zip.
